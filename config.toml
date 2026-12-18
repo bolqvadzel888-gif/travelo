@@ -1,0 +1,4 @@
+project_id = "zmzlajklgwcbakfzkopk"
+
+[functions.create-owner]
+verify_jwt = true
